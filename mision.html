@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mision</title>
+
+    <link rel="stylesheet" href="BOOTSTRAP/bootstrap.css">
+    <link rel="stylesheet" href="BOOTSTRAP/bootstrap.min.css">
+    <script src="BOOTSTRAP\bootstrap.bundle.js"></script>
+    <script src="BOOTSTRAP\bootstrap.bundle.min.js"></script>
+    <script src="BOOTSTRAP/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="mision.css">
+</head>
+<body>
+    <header>
+        <h3>Nombre de la empresa</h3>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="menunoticias.html">Noticias</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menusignup.html">Admin</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menuregistro.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" 
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="mision.html">Misión</a></li>
+                                <li><a class="dropdown-item" href="vision.html">Visión</a></li>
+                                <li><a class="dropdown-item" href="menuequipo.html">Equipo</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                        <button class="btn btn-outline-info" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="mision">
+        <div class="container my-5">
+            <div class="card p-0 shadow-sm">
+                <div class="row g-0">
+                    <div class="col-md-5">
+                        <img src="imagen.png" class="card-img rounded-start" alt="Descripción de la Misión">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <h3 class="card-title">Misión</h3>
+                            <p class="card-text text-secondary">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc maximus, nulla ut commodo sagittis, sapien dui mattis dui, non pulvinar lorem felis nec erat</p>
+                            <div class="d-flex gap-2 mt-4">
+                                <button class="btn btn-outline-primary">Cambiar tamaño de letra</button>
+                                <button class="btn btn-outline-primary">Cambiar color de letra</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="card.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+header h3{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+.registration-box {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.registration-box h3 {
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    flex: 1;
+    margin: 0 10px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+
+select {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid black;
+}
+
+.gender label,
+.activities label {
+    margin-right: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center; 
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 5px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    border-radius: 5px; 
+    min-width: auto;
+}
+
+.row.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.row.buttons .btn {
+    font-size: 14px;
+    padding: 6px 16px;
+    width: auto;     
+    border-radius: 5px;
+}
+
+.btn-register {
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+.btn-cancel {
+    background-color: red;
+    color: white;
+    border: none;
+}

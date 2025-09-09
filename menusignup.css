@@ -1,0 +1,50 @@
+header h3{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+.login-box {
+    border: 1px solid black;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.login-box h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+.login-box label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid black;
+    margin-bottom: 15px;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.botones .btn {
+    background-color: white;
+    border: 1px solid black;
+    padding: 6px 20px;
+    cursor: pointer;
+}
+
+.botones .btn:hover {
+    background-color: black;
+    color: white;
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias</title>
+
+    <link rel="stylesheet" href="BOOTSTRAP/bootstrap.css">
+    <link rel="stylesheet" href="BOOTSTRAP/bootstrap.min.css">
+    <script src="BOOTSTRAP\bootstrap.bundle.js"></script>
+    <script src="BOOTSTRAP\bootstrap.bundle.min.js"></script>
+    <script src="BOOTSTRAP/bootstrap.bundle.min.js"></script>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="menunoticias.css">
+</head>
+<body>
+    <header>
+        <h3>Nombre de la empresa</h3>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="menunoticias.html">Noticias</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menusignup.html">Admin</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menuregistro.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" 
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                                About
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="mision.html">Misión</a></li>
+                                <li><a class="dropdown-item" href="vision.html">Visión</a></li>
+                                <li><a class="dropdown-item" href="menuequipo.html">Equipo</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                        <button class="btn btn-outline-info" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="noticias">
+        <div class="container card-container">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header bg-light">
+                            NOTICIA
+                        </div>
+                        <img src="noticia.png" class="card-img-top p-3" alt="Imagen del producto">
+                        <div class="card-body">
+                            <p class="card-text mb-0">Descripción</p>
+                            <p class="card-text text-muted mb-3">Lorem ipsum dolor sit amet</p>
+                            <a href="https://www.eltiempo.com" class="btn btn-primary">Leer completa</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header bg-light">
+                            NOTICIA
+                        </div>
+                        <img src="noticia.png" class="card-img-top p-3" alt="Imagen del producto">
+                        <div class="card-body">
+                            <p class="card-text mb-0">Descripción</p>
+                            <p class="card-text text-muted mb-3">Lorem ipsum dolor sit amet</p>
+                            <a href="https://www.eltiempo.com" class="btn btn-primary">Leer completa</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-header bg-light">
+                            NOTICIA
+                        </div>
+                        <img src="noticia.png" class="card-img-top p-3" alt="Imagen del producto">
+                        <div class="card-body">
+                            <p class="card-text mb-0">Descripción</p>
+                            <p class="card-text text-muted mb-3">Lorem ipsum dolor sit amet</p>
+                            <a href="https://www.eltiempo.com" class="btn btn-primary">Leer completa</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="otros">
+        <div class="container-fluid mt-5">
+            <h2 class="text-center mb-4">Otras paginas de noticias</h2>
+            <div class="card p-4 mx-auto news-container">
+                <div class="row">
+                    <div class="col-6 text-center border-end">
+                        <h3 class="fw-bold fs-5">NACIONALES</h3>
+                        <ul class="list-unstyled">
+                            <li><span class="fw-bold">▼ Bogotá</span></li>
+                            <li><a href="https://www.eltiempo.com/">El Tiempo</a></li>
+                            <li><a href="https://www.elespectador.com/">El Espectador</a></li>
+                        </ul>
+                        <ul class="list-unstyled mt-3">
+                            <li><span class="fw-bold">▼ Neiva</span></li>
+                            <li><a href="https://www.lanacion.com.co/">La Nación</a></li>
+                            <li><a href="https://diariodelhuila.com/">El Diario del Huila</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 text-center">
+                        <h3 class="fw-bold fs-5">INTERNACIONALES</h3>
+                        <ul class="list-unstyled">
+                            <li><span class="fw-bold">▼ EE.UU</span></li>
+                            <li><a href="https://www.nytimes.com/" class="text-muted">The New York Times</a></li>
+                            <li><a href="https://www.latimes.com/">Los Angeles Times</a></li>
+                        </ul>
+                        <ul class="list-unstyled mt-3">
+                            <li><span class="fw-bold">▼ Argentina</span></li>
+                            <li><a href="https://www.lanacion.com.ar/">La Nación</a></li>
+                            <li><a href="https://www.clarin.com/">El Clarín</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
